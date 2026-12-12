@@ -1,0 +1,6 @@
+name: tooluniverse-extras
+description: >-
+  Non-life-science ToolUniverse tools: soil properties and classification
+  (SoilGrids, USDA SSURGO), energy carbon intensity and greenhouse-gas
+  emissions (UK Carbon Intensity API, EPA GHGRP), and nuclear structure and
+  decay data (IAEA Nuclear Data Services). All tools are keyless.

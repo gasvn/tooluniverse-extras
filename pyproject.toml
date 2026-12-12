@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tooluniverse-extras"
+version = "0.1.0"
+description = "Out-of-tree ToolUniverse plugin: soil, energy/emissions, and nuclear-data tools (all keyless)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tooluniverse",
+    "requests",
+]
+
+[project.entry-points."tooluniverse.plugins"]
+tooluniverse-extras = "tooluniverse_extras"
+
+[tool.setuptools]
+packages = ["tooluniverse_extras"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+tooluniverse_extras = ["data/*.json", "profile.yaml"]
